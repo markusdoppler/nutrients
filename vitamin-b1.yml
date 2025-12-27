@@ -1,0 +1,10 @@
+nameShort: Vit-B1
+nameLong: Vitamin B1
+deutsch: Thiamin
+classification: vitamin
+unit: mg
+dailyIntake:
+  f: 1.1
+  m: 1.4
+infos:
+  - Water soluble

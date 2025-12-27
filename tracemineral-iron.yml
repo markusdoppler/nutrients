@@ -1,0 +1,18 @@
+nameShort: Fe
+nameLong: Iron
+deutsch: Eisen
+classification: trace-mineral
+unit: mg
+dailyIntake:
+  f:  15  # gesundheit.gv.at
+  fp: 30  # gesundheit.gv.at
+  fl: 20  # gesundheit.gv.at
+  m:  10  # gesundheit.gv.at
+infos:
+  - plant iron can be better absorbed when consumed with vitamin C (or acid), e.g. orange or lemon juice.
+  - "Die gleichzeitige Aufnahme von Vitamin-C-reichen Lebensmitteln verbessert die Bioverfügbarkeit von pflanzlichem Eisen. Kaffee und Schwarzer Tee sollten hingegen nicht direkt vor, während oder nach einer eisenreichen Mahlzeit getrunken werden. Der Grund: Manche der darin enthaltenen Inhaltsstoffe (z.B. Polyphenole) können die Aufnahme des Eisens (Absorption) herabsetzen."
+examples:
+  - Hülsenfrüchte, wie Erbsen
+  - Nüsse
+  - Vollkorngetreide
+  - Spinat

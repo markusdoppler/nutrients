@@ -1,0 +1,8 @@
+nameShort: F
+nameLong: Fluoride
+deutsch: Fluorid
+classification: mineral
+unit: mg
+dailyIntake:
+  f: 3.1  # gesundheit.gv.at
+  m: 3.8  # gesundheit.gv.at

@@ -1,0 +1,8 @@
+nameShort: Om3-EPA
+nameLong: Omega-3 EPA
+deutsch: Eicosapentaensäure (EPA)
+unit: g
+infos:
+  - können in geringem Ausmaß auch aus ALA gebildet werden
+dailyIntake:
+  - 250

@@ -1,0 +1,18 @@
+nameShort: Protein
+nameLong: Protein
+unit: g
+dailyIntake: 70
+infos:
+  - roughly 1 g per kg of bodyweight
+examples:
+  - Getreide
+  - Hülsenfrüchte
+  - Kartoffeln
+  - Nüsse
+  - (Vollkorn-)Getreide
+  - Ölsamen
+  - Sojaprodukte
+  - Seitan
+  - Quinoa
+  - Amaranth
+classification: macronutrient

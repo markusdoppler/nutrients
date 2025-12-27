@@ -1,0 +1,8 @@
+nameShort: Vit-B9
+nameLong: Vitamin B9
+deutsch: Vitamin B9, Folsäure
+classification: vitamin
+unit: µg
+dailyIntake: 200.0
+infos:
+  - Water soluble

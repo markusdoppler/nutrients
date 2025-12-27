@@ -1,0 +1,9 @@
+nameShort: Choline
+nameLong: Choline
+unit: mg
+classification: other
+dailyIntake: 
+ - m: 550 mg # nutrition.bmj.com
+ - f: 425 mg # nutrition.bmj.com
+ - fp: 450 mg # nutrition.bmj.com
+ - fl: 550 mg # nutrition.bmj.com

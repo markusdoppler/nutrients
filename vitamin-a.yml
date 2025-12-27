@@ -1,0 +1,7 @@
+nameShort: Vit-A
+nameLong: Vitamin A
+classification: vitamin
+unit: µg
+dailyIntake: 800.0
+infos:
+  - Fat soluble

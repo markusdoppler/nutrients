@@ -1,0 +1,10 @@
+nameShort: Om3-DHA
+nameLong: Omega-3 DHA
+deutsch: Docosahexaensäure (DHA)
+unit: mg
+infos:
+  - können in geringem Ausmaß auch aus ALA gebildet werden
+dailyIntake:
+  - 250
+examples:
+  - mit Mikroalgenölen angereicherte Lebensmittel

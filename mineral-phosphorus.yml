@@ -1,0 +1,10 @@
+nameShort: P
+nameLong: Phosphorus
+deutsch: Phosphor
+classification: mineral
+unit: mg
+dailyIntake:
+  f:  700  # gesundheit.gv.at
+  fp: 800  # gesundheit.gv.at
+  fl: 900  # gesundheit.gv.at
+  m:  700  # gesundheit.gv.at

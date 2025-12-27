@@ -1,0 +1,17 @@
+nameShort: Vit-B2
+nameLong: Vitamin B2
+deutsch: Riboflavin
+classification: vitamin
+unit: mg
+dailyIntake:
+  f: 1.1  # Niko Rittenau
+  m: 1.4  # Niko Rittenau
+infos:
+  - Water soluble
+examples:
+  - "Vollkorn: Vorkommen in Randschichten sowie im Keim des Getreides"
+  - Ölsamen
+  - Nüsse
+  - Hülsenfrüchte
+  - verschiedene Gemüsearten (z.B. Brokkoli, Grünkohl)
+  - Vollkorngetreide

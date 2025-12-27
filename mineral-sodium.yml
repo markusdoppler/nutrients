@@ -1,0 +1,7 @@
+nameShort: Na
+nameLong: Sodium
+unit: mg
+classification: mineral
+dailyIntake:
+  f: 1500  # gesundheit.gv.at
+  m: 1500  # gesundheit.gv.at

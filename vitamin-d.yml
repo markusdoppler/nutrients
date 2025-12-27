@@ -1,0 +1,10 @@
+nameShort: Vit-D
+nameLong: Vitamin D
+classification: vitamin
+unit: µg
+infos:
+  - Fat soluble
+examples:
+  - Einige Speisepilze (z.B. Steinpilze, Eierschwammerl, Champignons)
+  - mit Vitamin D angereicherte Lebensmittel (z.B. Margarine)
+  - der Aufenthalt im Freien.

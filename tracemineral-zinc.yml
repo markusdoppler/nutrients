@@ -1,0 +1,25 @@
+nameShort: Zn
+nameLong: Zinc
+classification: trace-mineral
+unit: mg
+dailyIntake:
+  f:    7  # gesundheit.gv.at
+  fp4: 10  # gesundheit.gv.at
+  fl:  11  # gesundheit.gv.at
+  m:   10  # gesundheit.gv.at
+  m:   14  # DGE
+  m:   16  # 
+infos: 
+  - "Zinkaufnahme erhöht durch: Früchte"
+  - "Zinkaufnahme gehemmt durch: Schwarztee, Grüntee, Matcha, Kakao, Kaffee"
+examples:
+  - Vollkorngetreide
+  - Hülsenfrüchte
+  - Ölsamen
+  - Nüsse
+  - "Erdnüsse: 3 mg"
+  - "Haferflocken: 4 mg"
+  - "Sesam: 8 mg"
+  - "Kürbiskerne: 7 mg"
+  - "Linsen (trocken): 3-4 mg"
+  - "Leinsamen: 5-6 mg"

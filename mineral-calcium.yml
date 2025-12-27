@@ -1,0 +1,18 @@
+nameShort: Ca
+nameLong: Calcium
+deutsch: Kalzium
+classification: mineral
+unit: mg
+dailyIntake: 
+  f:   1000  # gesundheit.gv.at
+  m:   1000  # gesundheit.gv.at
+  f50: 1300  # gesundheit.gv.at
+  m65: 1300  # gesundheit.gv.at
+examples:
+  - Manche Gemüsesorten (z.B. Brokkoli, Grünkohl, Rucola)
+  - Nüsse (z.B. Hasel-, Paranüsse)
+  - Hülsenfrüchte
+  - Fleischersatz aus Soja
+  - Tofu
+  - Mineralwasser mit Kalzium > 150 mg/l
+  - mit Kalzium angereicherte Lebensmittel (z.B. Sojamilch)

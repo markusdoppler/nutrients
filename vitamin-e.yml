@@ -1,0 +1,7 @@
+nameShort: Vit-E
+nameLong: Vitamin E
+classification: vitamin
+unit: mg
+dailyIntake: 12.0
+infos:
+  - Fat soluble

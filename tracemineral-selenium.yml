@@ -1,0 +1,15 @@
+nameShort: Se
+nameLong: Selenium
+classification: trace-mineral
+unit: µg
+dailyIntake:
+  f:  60  # gesundheit.gv.at
+  fl: 75  # gesundheit.gv.at
+  m:  70  # gesundheit.gv.at
+examples:
+  - Kohl (z.B. Brokkoli, Weißkohl)
+  - Zwiebelgemüse (z.B. Knoblauch, Zwiebel)
+  - Pilze
+  - Spargel
+  - Hülsenfrüchte
+  - Paranüsse

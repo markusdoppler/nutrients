@@ -1,0 +1,11 @@
+nameShort: Vit-B12
+nameLong: Vitamin B12
+classification: vitamin
+Deutsch: Cobalamin
+unit: µg
+dailyIntake:
+  f: 4
+  fl: 5.5
+  m: 4
+infos:
+  - Water soluble

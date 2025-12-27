@@ -1,0 +1,7 @@
+nameShort: Vit-C
+nameLong: Vitamin C
+classification: vitamin
+unit: mg
+dailyIntake: 80.0
+infos:
+  - Water soluble

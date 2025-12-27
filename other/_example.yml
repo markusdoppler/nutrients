@@ -1,0 +1,11 @@
+nameShort: Example
+nameLong: Example Nutrient
+unit: g
+dailyIntake:
+  - f: 2500  # female
+  - fp: 2500  # female, pregnant
+  - fl: 2500  # female, lactating
+  - f50: 2500  # female, older than 50 years / after menopause
+  - m: 2500  # male
+  - m65: 2500  # male, older than 65 years
+dailyIntakeSource: healthy.org

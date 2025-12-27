@@ -1,0 +1,8 @@
+nameShort: Om3-ALA
+nameLong: Omega-3 ALA
+deutsch: α-Linolensäure (ALA), 18:3
+unit: g
+dailyIntake:
+  - 1 - 2
+examples:
+  - Raps-, Walnuss- und Leinsamenöl

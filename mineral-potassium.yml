@@ -1,0 +1,8 @@
+nameShort: K
+nameLong: Potassium
+unit: mg
+classification: mineral
+dailyIntake: 
+  f:  4000  # gesundheit.gv.at
+  fl: 4400  # gesundheit.gv.at
+  m:  4000  # gesundheit.gv.at

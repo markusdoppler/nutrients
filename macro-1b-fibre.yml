@@ -1,0 +1,8 @@
+nameShort: Fibre
+nameLong: Fibre
+deutsch: Ballaststoffe
+unit: g
+dailyIntake: 
+ - 100  # Rewilding Gurus
+ -  30  # Darm mit Charme
+classification: macronutrient

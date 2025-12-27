@@ -1,0 +1,14 @@
+nameShort: I
+nameLong: Iodine
+deutsch: Jod
+classification: trace-mineral
+unit: µg
+dailyIntake:
+  f:  200   # gilt für A+DE; gesundheit.gv.at
+  fp: 230   # gilt für A+DE; gesundheit.gv.at
+  fl: 260   # gilt für A+DE; gesundheit.gv.at
+  m:  200   # gilt für A+DE; gesundheit.gv.at
+examples:
+  - Jodiertes und fluoriertes Speisesalz sowie daraus hergestellte Lebensmittel
+  - mit Meeresalgen versetztes Meersalz mit definiertem Jodgehalt
+  - gelegentlicher Verzehr von Meeresalgen mit moderatem Jodgehalt (z.B. Nori oder Wakame)

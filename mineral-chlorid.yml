@@ -1,0 +1,7 @@
+nameShort: Cl
+nameLong: Chlorid
+classification: mineral
+unit: mg
+dailyIntake:
+  f: 2300  # gesundheit.gv.at
+  m: 2300  # gesundheit.gv.at

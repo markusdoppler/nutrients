@@ -1,0 +1,13 @@
+nameShort: Mg
+nameLong: Magnesium
+deutsch: Magnesium
+classification: mineral
+unit: mg
+dailyIntake:
+  f:  300  # gesundheit.gv.at
+  fp: 310  # gesundheit.gv.at
+  fl: 390  # gesundheit.gv.at
+  m:  350  # gesundheit.gv.at
+story: 
+  magnesium citrat - nicht alleine
+  magnesium bisglycinat
